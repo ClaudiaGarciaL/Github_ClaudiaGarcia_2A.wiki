@@ -17,7 +17,7 @@ Pilot: [Rei Ayanami](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/w
 
 
 ### EVA Unit 01
-Pilot: [Shinji Ikari](http://www.limni.net)
+Pilot: [Shinji Ikari](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/wiki/Pilots#shinji-ikari)
 
 | FRONT | 
 |---|
