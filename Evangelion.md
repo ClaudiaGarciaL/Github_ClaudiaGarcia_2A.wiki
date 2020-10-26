@@ -37,7 +37,7 @@ Pilot: [Asuka Langley](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A
 
 ### EVA Unit 08
 
-Pilot: [Mari Makinami](http://www.limni.net)
+Pilot: [Mari Makinami](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/wiki/Pilots#mari-makinami)
 
 | FRONT | 
 |---|
