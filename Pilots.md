@@ -8,6 +8,14 @@ The reason of this is not explained for some time, until it is revealed that the
 
 Once inserted inside and connected to the Eva, the entry plug is filled with a translucent, breathable liquid known as **LCL**, which allows the pilots to electrochemically control the Evas. LCL is repeatedly described as smelling like blood and is revealed later on to be derived from the blood of the second Angel, Lilith. The pilots wear uniforms called **plug suits** and devices called interface **headsets** on their heads to achieve better synchronization with the Eva.
 
+The principal pilots of the show are:
+
+* Rei Ayanami
+* Asuka Langley
+* Shinji Ikari
+* Mari Makinami
+
+
 ## The First Child
 
 ### REI AYANAMI
