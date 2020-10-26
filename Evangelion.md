@@ -9,7 +9,7 @@
 _Production Model Eva Units have varying numbers of eyes. Unit 02 has four, Units 03 and 04 have two, and Units 05 through 13 have no visible eyes._
 
 ### EVA Unit 00
-Pilot: [Rei Ayanami](http://www.limni.net)
+Pilot: [Rei Ayanami](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/wiki/Pilots#rei-ayanami)
 | FIRST DESIGN  |  SECOND DESIGN |
 |---|---|
 | ![FirstDesign](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/blob/main/Wikisources/Evangelion_Unit-00_Prototype_front.png "eva 00 yellow")  | ![SeconDesign](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/blob/main/Wikisources/240-2401501_neon-genesis-evangelion-evangelion-unit-00-transparent.png "eva 00 blue")  |   
