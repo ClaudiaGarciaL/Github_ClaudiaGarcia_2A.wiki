@@ -2,6 +2,8 @@
 
 **Evangelions**, also referred to as **EVAs** are the fictional Cyborg piloted by the Children chosen by the Marduk Institute. The Evas were created by **NERV**. Their principal purpose is to defend Tokyo-3 from the Angels. The visuals of the Evas were designed by _Ikuto Yamashita_ and series director _Hideaki Anno_, who also created their stories.
 
+An Evangelion (エヴァンゲリオン) is a giant humanoid being of near-godlike power, created from samples of the First Angel, Adam (although Unit-01 might be an exception). Evangelions were supposedly created to combat the Angel threat, although their most important function (and one of their greatest secrets) is to initiate Third Impact to evolve humanity further. Evangelions have been imbued with human souls. With the exception of Unit-00 and possibly the Mass Production Evas, that is always the soul of the pilot's mother.
+
 ## Production Model Units
 
 ***
