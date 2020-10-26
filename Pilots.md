@@ -2,7 +2,7 @@
 
 ***
 
-### The only people who can pilot Evas are **children** whose mothers have died after the **Second Impact**, who are chosen by the Marduk Institute and designated in numeral order as "children" (i.e. _First Child, Second Child_).
+#### The only people who can pilot Evas are **children** whose mothers have died after the **Second Impact**, who are chosen by the Marduk Institute and designated in numeral order as "children" (i.e. _First Child, Second Child_).
 
 The reason of this is not explained for some time, until it is revealed that the souls of the pilots' mothers are integrated with the Evas to enable a psychic link between the two.
 
