@@ -27,7 +27,7 @@ Pilot: [Shinji Ikari](http://www.limni.net)
  
 ### EVA Unit 02
 
-Pilot: [Asuka Langley](http://www.limni.net)
+Pilot: [Asuka Langley](https://github.com/ClaudiaGarciaL/Github_ClaudiaGarcia_2A/wiki/Pilots#asuka-langley)
 
 | NORMAL DESIGN  |  BEAST MODE |
 |---|---|
